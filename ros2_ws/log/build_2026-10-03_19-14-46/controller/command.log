@@ -1,0 +1,2 @@
+Invoking command in '/home/sidibe/ros2_ws/build/controller': /usr/bin/cmake /home/sidibe/ros2_ws/src/controller -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/controller
+Invoked command in '/home/sidibe/ros2_ws/build/controller' returned '1': /usr/bin/cmake /home/sidibe/ros2_ws/src/controller -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/controller

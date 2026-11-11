@@ -1,0 +1,9 @@
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/uninstall.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/controller_uninstall.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/test.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/edit_cache.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/rebuild_cache.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/list_install_components.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/install.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/install/local.dir
+/home/sidibe/ros2_ws/build/controller/CMakeFiles/install/strip.dir

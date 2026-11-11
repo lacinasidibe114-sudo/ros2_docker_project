@@ -1,0 +1,31 @@
+services:
+  ros2:
+    build: .
+    image: ros2-jazzy-dev
+    container_name: ros2_dev_gazebo
+    network_mode: host
+    stdin_open: true
+    tty: true
+
+    # Accélération graphique matérielle (GPU)
+    devices:
+      - /dev/dri:/dev/dri
+    group_add:
+      - video
+      
+
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - XAUTHORITY=/tmp/.Xauthority
+      - ROS_DOMAIN_ID=0
+      # Décommente si rviz2/gazebo plantent (rendu logiciel, plus lent mais fiable) :
+      # - LIBGL_ALWAYS_SOFTWARE=1
+
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ${HOME}/.Xauthority:/tmp/.Xauthority:rw
+      - ${HOME}/ros2_docker_project/ros2_ws:/home/sidibe/ros2_ws
+      - /etc/localtime:/etc/localtime:ro
+
+    command: bash

@@ -1,0 +1,6 @@
+Invoking command in '/home/sidibe/ros2_ws/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/sidibe/ros2_ws/src/controller -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/controller
+Invoked command in '/home/sidibe/ros2_ws/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/sidibe/ros2_ws/src/controller -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/controller
+Invoking command in '/home/sidibe/ros2_ws/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sidibe/ros2_ws/build/controller -- -j16 -l16
+Invoked command in '/home/sidibe/ros2_ws/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sidibe/ros2_ws/build/controller -- -j16 -l16
+Invoking command in '/home/sidibe/ros2_ws/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sidibe/ros2_ws/build/controller
+Invoked command in '/home/sidibe/ros2_ws/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sidibe/ros2_ws/build/controller
