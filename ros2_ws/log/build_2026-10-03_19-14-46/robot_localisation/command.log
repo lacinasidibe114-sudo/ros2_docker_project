@@ -1,2 +1,0 @@
-Invoking command in '/home/sidibe/ros2_ws/build/robot_localisation': /usr/bin/cmake /home/sidibe/ros2_ws/src/robot_localisation -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/robot_localisation
-Invoked command in '/home/sidibe/ros2_ws/build/robot_localisation' returned '1': /usr/bin/cmake /home/sidibe/ros2_ws/src/robot_localisation -DCMAKE_INSTALL_PREFIX=/home/sidibe/ros2_ws/install/robot_localisation
